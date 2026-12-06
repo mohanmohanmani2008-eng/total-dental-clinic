@@ -1,0 +1,6 @@
+{
+  "name": "TOTAL DENTAL CLINIC",
+  "description": "Comprehensive modern dental care, 3D digital diagnostics, clinical gallery, and WhatsApp appointment scheduling at TOTAL DENTAL CLINIC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
